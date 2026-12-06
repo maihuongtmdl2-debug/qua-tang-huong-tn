@@ -784,6 +784,131 @@
       color: var(--ink-body);
     }
 
+    .yt-showcase {
+      margin-top: 22px;
+      padding: 20px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #FFF5F9, #FDE8F1);
+      border: 1.5px solid rgba(217, 91, 138, 0.30);
+    }
+
+    .yt-showcase-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .yt-showcase-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.18rem;
+      color: var(--ink-dark);
+    }
+
+    .yt-channel-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #E53955, #C62843);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(229, 57, 85, 0.25);
+    }
+
+    .yt-video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .yt-video-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 14px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      border: 1px solid rgba(217, 91, 138, 0.24);
+      text-decoration: none;
+      color: var(--ink-dark);
+      box-shadow: 0 6px 18px rgba(181, 56, 105, 0.08);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .yt-video-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(181, 56, 105, 0.16);
+    }
+
+    .yt-video-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #FCE6EF;
+      color: var(--gold-deep);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .yt-video-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink-dark);
+      line-height: 1.35;
+    }
+
+    .yt-video-desc {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .yt-video-watch {
+      margin-top: auto;
+      padding-top: 4px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #D83150;
+    }
+
+    .connect-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .yt-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 56px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #E53955 0%, #C21F3B 100%);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.02rem;
+      box-shadow: 0 12px 28px rgba(229, 57, 85, 0.30);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      max-width: 100%;
+    }
+
+    .yt-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(229, 57, 85, 0.40);
+    }
+
     /* ================= TRANG 4: BỘ SƯU TẬP KHOẢNH KHẮC ================= */
     .gallery-grid {
       display: grid;
@@ -1242,7 +1367,8 @@
       }
 
       .journey-grid,
-      .passion-list {
+      .passion-list,
+      .yt-video-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1473,10 +1599,10 @@
           </article>
 
           <article class="passion-card">
-            <span class="passion-tag">🤖 Học Hỏi & Làm Chủ AI</span>
-            <h3>Tư Duy Đổi Mới Thời Đại Số</h3>
+            <span class="passion-tag">🤖 Học AI & Sáng Tạo Video</span>
+            <h3>Sáng Tác Nhạc & Lan Tỏa Cảm Hứng</h3>
             <p>
-              Say mê tìm hiểu lộ trình từ đặt câu hỏi, viết Prompt đến thiết kế hệ thống AI thông minh để tối ưu công việc và chia sẻ tri thức hữu ích cho cộng đồng.
+              Say mê học hỏi công nghệ AI để tự tay sáng tác âm nhạc, dựng những thước phim truyền cảm hứng giàu cảm xúc và chia sẻ rộng rãi trên Facebook cùng kênh YouTube cá nhân.
             </p>
           </article>
 
@@ -1487,6 +1613,37 @@
               <em>“Không cần nhanh nhất, không cần nhiều nhất, chỉ cần hôm nay vẫn bước ra ngoài, vẫn vận động, vẫn yêu đời và chăm sóc chính mình.”</em>
             </p>
           </article>
+        </div>
+
+        <div class="yt-showcase">
+          <div class="yt-showcase-header">
+            <h3 class="yt-showcase-title">🎬 Tác Phẩm Âm Nhạc & Video AI Nổi Bật Trên YouTube</h3>
+            <a class="yt-channel-chip" href="https://www.youtube.com/@MaiH%C6%B0%E1%BB%9Dng-TN" target="_blank" rel="noopener noreferrer">
+              ▶ Kênh YouTube Mai Hường
+            </a>
+          </div>
+          <div class="yt-video-grid">
+            <a class="yt-video-card" href="https://www.youtube.com/watch?v=lOwUVSzzGEw" target="_blank" rel="noopener noreferrer">
+              <span class="yt-video-badge">🎵 Sáng Tác Nhạc</span>
+              <span class="yt-video-name">Đà Lạt Giấu Em Ở Nơi Đâu</span>
+              <span class="yt-video-desc">Ca khúc trữ tình sâu lắng, giàu chất thơ do chính chị sáng tạo bằng cảm xúc và công nghệ AI.</span>
+              <span class="yt-video-watch">Xem trên YouTube →</span>
+            </a>
+
+            <a class="yt-video-card" href="https://www.youtube.com/watch?v=gptKxM_SMNM" target="_blank" rel="noopener noreferrer">
+              <span class="yt-video-badge">💖 Học AI · Truyền Cảm Hứng</span>
+              <span class="yt-video-name">Từ AI Đến Trái Tim</span>
+              <span class="yt-video-desc">Hành trình học hỏi AI đầy nhiệt huyết — biến công nghệ hiện đại thành cầu nối lan tỏa yêu thương.</span>
+              <span class="yt-video-watch">Xem trên YouTube →</span>
+            </a>
+
+            <a class="yt-video-card" href="https://www.youtube.com/watch?v=VuhAMcVH8yg" target="_blank" rel="noopener noreferrer">
+              <span class="yt-video-badge">🎬 Video Ấn Tượng</span>
+              <span class="yt-video-name">Đà Lạt Giấu Em Ở Đâu</span>
+              <span class="yt-video-desc">Thước phim âm nhạc lãng mạn lưu giữ những cung bậc cảm xúc đẹp đẽ trên kênh Mai Hường.</span>
+              <span class="yt-video-watch">Xem trên YouTube →</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -1613,7 +1770,7 @@
             Hẹn gặp lại <strong>Huong Tn</strong> trên những cung đường rực nắng, những trận cầu đầy ắp tiếng cười và thật nhiều dấu ấn rạng rỡ phía trước!
           </p>
 
-          <div>
+          <div class="connect-btn-group">
             <a
               id="fbConnectBtn"
               class="fb-cta-btn"
@@ -1623,6 +1780,17 @@
             >
               <span>💙</span>
               <span>Kết nối Facebook Chính Chủ</span>
+            </a>
+
+            <a
+              id="ytConnectBtn"
+              class="yt-cta-btn"
+              href="https://www.youtube.com/@MaiH%C6%B0%E1%BB%9Dng-TN"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>▶</span>
+              <span>Kết nối YouTube Mai Hường</span>
             </a>
           </div>
 
